@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Media"
+  short_description: "Generate NotebookLM media with nlm"
+  default_prompt: "Use $notebooklm to create requested NotebookLM media."
